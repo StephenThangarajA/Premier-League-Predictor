@@ -1,29 +1,41 @@
-# Premier League Match Predictor⚽
+# ⚽ Premier League Match Predictor
 
-This is a web application that predicts match outcomes in the English Premier League based on historical data. The project consists of a React-based frontend, a Python Flask backend for predictions, and a CSV file containing match data.
+Predict English Premier League match outcomes using historical data and machine learning.
 
+This project uses a Flask backend for prediction logic and a React frontend for user interaction.
 
-## Table of Contents
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Installation](#installation)
-- [Usage](#usage)
-- [License](#license)
+> 🎥 **Demo Video:** (https://drive.google.com/file/d/12Fb0FD8Zn8gpwfUnwmuaWXatmzt0jHJ2/view?usp=sharing)
 
+---
 
-## Features
-- **Interactive UI**: User-friendly interface to input home and away teams.
-- **Prediction**: Displays predicted scores for selected teams.
-- **Data-driven Analysis**: Uses historical data for predictions.
-- **API Integration**: Backend Flask API for processing and prediction.
+## 📌 Features
 
+- 🧠 Predict scores based on home and away teams
+- 🔮 ML-based prediction logic using historical match data
+- ⚛️ Interactive React UI with simple and intuitive design
+- 🔗 Backend API built with Python Flask
+- 📊 CSV dataset used for model training
 
-## Tech Stack
-- **Frontend**: React (JSX + Vite)
-- **Backend**: Python Flask
-- **Data Analysis**: Python (Pandas, Scikit-learn)
-- **Database**: CSV file for storing historical match data
+---
 
+## 🛠 Tech Stack
+
+| Frontend | Backend | ML/Data |
+|----------|---------|---------|
+| React + Vite | Flask | Pandas, Scikit-learn |
+| JavaScript | Python | CSV (Historical Matches) |
+
+---
+
+## 📂 Project Structure
+
+`
+Premier-League-Predictor/
+├── Frontend/ # React Frontend (Vite)
+├── Backend/ # Flask Backend
+├── Google_OAuth_Setup.md
+└── README.md
+`
 
 ## Installation
 
